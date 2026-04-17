@@ -1,10 +1,11 @@
+import { readFile } from "node:fs/promises"
 import { join } from "node:path"
 
 async function loadTsconfig(
 	tsconfigPath: string = join(process.cwd(), "tsconfig.json")
 ) {
-	const tsconfig = await import(tsconfigPath)
-	return tsconfig.default
+	const tsconfig = JSON.parse(await readFile(tsconfigPath, "utf-8"))
+	return tsconfig;
 }
 
 function removeWildcard(str: string) {
