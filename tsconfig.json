@@ -6,7 +6,6 @@
 		"moduleResolution": "bundler",
 		"allowImportingTsExtensions": true,
 		"resolveJsonModule": true,
-		"resolvePackageJsonExports": false,
 		"isolatedModules": true,
 		"verbatimModuleSyntax": true,
 		"noEmit": true,
@@ -42,5 +41,5 @@
 		"types": ["node"]
 	},
 	"include": ["src/**/*", "scripts/**/*", "tsup.config.ts"],
-	"exclude": ["node_modules", "dist", "**/*.test.ts", "**/*.spec.ts"],
+	"exclude": ["node_modules", "dist", "**/*.test.ts", "**/*.spec.ts"]
 }
