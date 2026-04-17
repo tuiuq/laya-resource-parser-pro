@@ -1,4 +1,4 @@
-import { aliasesPlugin } from "scripts/aliasesPlugin"
+import { aliasesPlugin } from "./scripts/aliasesPlugin.ts"
 import { defineConfig, type Options } from "tsup"
 
 export default defineConfig({
