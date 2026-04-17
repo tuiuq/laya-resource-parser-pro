@@ -36,11 +36,11 @@
 		"declarationMap": true,
 		"sourceMap": true,
 		"outDir": "./dist",
-		"rootDir": "./src",
 		"experimentalDecorators": false,
 		"emitDecoratorMetadata": false,
 		"ignoreDeprecations": "6.0",
+		"types": ["node"]
 	},
-	"include": ["src/**/*"],
+	"include": ["src/**/*", "scripts/**/*", "tsup.config.ts"],
 	"exclude": ["node_modules", "dist", "**/*.test.ts", "**/*.spec.ts"],
 }
