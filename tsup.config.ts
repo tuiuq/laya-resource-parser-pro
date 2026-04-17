@@ -6,7 +6,6 @@ export default defineConfig({
 	format: ["cjs"],
 	target: "node18",
 	clean: true,
-	dts: true,
 	splitting: false,
 	bundle: true,
 	skipNodeModulesBundle: true,
