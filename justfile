@@ -6,3 +6,6 @@ dev:
 
 build:
 	{{BIN}}/tsup --minify
+
+ai-commit:
+	ac g
