@@ -2,6 +2,10 @@ import { Command } from "commander"
 import { version } from "../package.json"
 import { setupParseCommand } from "./commands/parse";
 
+import { Chalk } from "chalk"
+
+const chalk = new Chalk();
+
 async function main() {
 	const program = new Command();
 
@@ -21,5 +25,5 @@ async function main() {
 }
 
 main().catch(error => {
-	console.error("An error occurred:", error)
+	console.error(chalk.red("An error occurred:"), chalk.red((error as Error).stack));
 })
