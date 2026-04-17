@@ -1,4 +1,5 @@
-import { defineConfig } from "tsup"
+import { aliasesPlugin } from "scripts/aliasesPlugin"
+import { defineConfig, type Options } from "tsup"
 
 export default defineConfig({
 	entry: ["src/index.ts"],
@@ -8,5 +9,8 @@ export default defineConfig({
 	dts: true,
 	splitting: false,
 	bundle: true,
-	skipNodeModulesBundle: true
-})
+	skipNodeModulesBundle: true,
+	async esbuildOptions(options) {
+		options.alias = await aliasesPlugin();
+	}
+} as Options)
