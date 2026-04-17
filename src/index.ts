@@ -1,5 +1,6 @@
 import { Command } from "commander"
 import { version } from "../package.json"
+import { setupParseCommand } from "./commands/parse";
 
 async function main() {
 	const program = new Command();
@@ -10,6 +11,7 @@ async function main() {
 		.version(version, "-V, --version")
 		.description("Laya资源解析器 - 解析Laya项目中的资源依赖关系")
 
+	setupParseCommand(program);
 
 	if (process.argv.length <= 2) {
 		program.help();
